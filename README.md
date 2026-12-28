@@ -1,6 +1,6 @@
 # starred-485
 
-485 GitHub repositories I starred, sorted by topic, searchable.
+485 GitHub repositories I starred, sorted by topic, searchable. Honest count: 478 of 485 are parsed into the page so far; 7 entries still need a parser fix.
 
 ## What it is
 A static page listing my former GitHub stars by category: AI/agents, infra, frontend, backend, tools, games, security, learning and more.
