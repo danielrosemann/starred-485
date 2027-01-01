@@ -18,3 +18,8 @@ Open `index.html` in a browser. No build step, no dependencies.
 
 ## Why
 GitHub stars do not scale. This archive keeps the list searchable after unstarring.
+
+---
+
+Built by Daniel Rosemann near Frankfurt. Issues and PRs welcome.
+Voluntary support only, no SLAs. — Daniel
